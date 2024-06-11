@@ -12,6 +12,8 @@ JSON Format:
 }
 ```
 
+#### All macros must specify `macro_type`
+
 <br>
 <br>
 
