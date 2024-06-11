@@ -10,7 +10,7 @@
 [[Camera Input|camera input]]  
 * Creating a camera macro
 * Numerical angle
-* Angle from file
+* Angles from file
 * JSON format
 
 [[How to Stop a Macro|stopping macros]]  
