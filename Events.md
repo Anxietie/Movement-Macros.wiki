@@ -1,0 +1,1 @@
+Events are of the macro type `event` and must specify the fields: `event_type`, `macro`, and `fire_mode`.
