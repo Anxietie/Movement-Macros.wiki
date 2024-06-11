@@ -2,18 +2,18 @@
 * Creating the actual JSON
 * JSON format  
 
-[[Movement Macro|movement macro]]  
+[[Movement Input|movement input]]  
 * Creating a movement macro
 * Using different movement types
 * JSON format
 
-[[Camera Macro|camera macro]]  
+[[Camera Input|camera macro]]  
 * Creating a camera macro
 * Numerical angle
 * Angle from file
 * JSON format
 
-[[Stop Macro|stop macro]]  
+[[How to Stop a Macro|stop macro]]  
 * Creating a stop macro
 * How to link stop macros with input macros
 * JSON format
