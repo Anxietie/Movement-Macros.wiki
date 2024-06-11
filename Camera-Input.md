@@ -1,5 +1,7 @@
 Camera inputs are of the macro type "camera". The only camera input available is to change the client's yaw. This input must specify `delay` and one of either `angle` or `angles`.
 
+When using the `angles` field, a file is specified rather than an angle. Acceptable files must be of the `.macro` file extension. See [this example](https://github.com/Anxietie/Movement-Macros/blob/1.20.4/src/main/resources/example/example.macro).
+
 JSON Format:
 ```json
 "inputs": [
