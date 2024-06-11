@@ -1,1 +1,1 @@
-a
+The only camera input available is to change the client's yaw. 
