@@ -8,7 +8,7 @@ JSON Format:
     "macro_type": "camera",
     "angle": <float>,
     "angles": <.macro file identifier>,
-    "delay": <delay in ticks>,
+    "delay": <delay in ticks>
   }
 ]
 ```
