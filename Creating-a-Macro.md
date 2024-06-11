@@ -13,6 +13,7 @@ JSON Format:
 ```
 
 
+
 <b name="f1"><sup>[1]</sup></b> The inputs array is where all the individual input `JsonObjects` go. These are created by the user and get run in sequence when the parent macro is ran
 
 <b name="f2"><sup>[2]</sup></b> The name of the macro will essentially be its id. No two enabled macros can have the same name. Acceptable names may include any characters
