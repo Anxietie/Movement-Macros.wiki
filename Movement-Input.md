@@ -4,13 +4,16 @@ Inputs can be ran in parallel with other inputs (i.e. left and forward can be he
 
 JSON Format:
 ```json
-{
-  "macro_type": "movement",
-  "movement_type": "<left|right|forward|back|jump|sneak|sprint>"
-  "press_type": "<tap|hold_duration|hold>"
-  "delay": <delay in ticks>
-  "duration": <duration in ticks>
-}
+"inputs": [
+  "...": "...",
+  {
+    "macro_type": "movement",
+    "movement_type": "<left|right|forward|back|jump|sneak|sprint>"
+    "press_type": "<tap|hold_duration|hold>"
+    "delay": <delay in ticks>
+    "duration": <duration in ticks>
+  }
+]
 ```
 
 Optional Fields:
