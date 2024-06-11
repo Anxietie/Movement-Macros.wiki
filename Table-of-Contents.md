@@ -15,13 +15,13 @@
 
 [[How to Stop a Macro|stopping macros]]  
 * Creating a stop macro
+* ID precedence of macros
 * How to link stop macros with input macros
 * JSON format
 
 [[Event Macro|events]]  
 * Creating an event macro
 * Using different event types
-* ID precedence of macros
 * JSON format
 
 
