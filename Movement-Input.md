@@ -1,0 +1,1 @@
+Movement inputs are of the macro type `movement` and include jumping, any WASD input, sneaking, and sprinting.
