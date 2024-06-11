@@ -8,9 +8,9 @@ JSON Format:
   "...": "...",
   {
     "macro_type": "movement",
-    "movement_type": "<left|right|forward|back|jump|sneak|sprint>"
-    "press_type": "<tap|hold_duration|hold>"
-    "delay": <delay in ticks>
+    "movement_type": "<left|right|forward|back|jump|sneak|sprint>",
+    "press_type": "<tap|hold_duration|hold>",
+    "delay": <delay in ticks>,
     "duration": <duration in ticks>
   }
 ]
