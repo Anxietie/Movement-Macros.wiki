@@ -11,8 +11,8 @@ JSON Format:
   "trigger": "<input>"
 }
 ```
-
-#### All macros must specify `macro_type`
+<br>
+**All macros must specify `macro_type`**
 
 <br>
 <br>
