@@ -6,4 +6,5 @@
 * [[Camera Input|camera input]]
 * [[How to Stop Macros|stopping macros]]
 * [[Using Events|events]]
+* [[Debug Mode|debug mode]]
 ###
