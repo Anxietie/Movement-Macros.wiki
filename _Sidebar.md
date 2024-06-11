@@ -1,9 +1,9 @@
 # Movmacro Wiki
 * [[Home|home]]
-  * [[Table of Contents|toc]]
-  * [[How to Create a Macro|mkmacro]]
-* [[Movement Macro|movmacro]]
-* [[Camera Macro|cammacro]]
-* [[Stop Macro|stopmacro]]
-* [[Event Macro|evtmacro]]
+  * [[Table of Contents|table of contents]]
+  * [[How to Create a Macro|creating a macro]]
+* [[Movement Macro|movement macro]]
+* [[Camera Macro|camera macro]]
+* [[Stop Macro|stop macro]]
+* [[Event Macro|event macro]]
 ###
