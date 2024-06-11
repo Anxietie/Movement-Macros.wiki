@@ -21,5 +21,5 @@ JSON Format:
 
 <b name="f1"><sup>[1]</sup></b> The `angle` field specifies the yaw to *add* to the client's initial yaw
 
-<b name="f2"><sup>[2]</sup></b> The `angles` field specifies the *name* of a .macro file found in the .macro file's header created by the user. Similarly to the `angle` field, this file specifies a series of floats to *add* to the initial yaw per tick
+<b name="f2"><sup>[2]</sup></b> The `angles` field specifies the *name* of a .macro file found in the .macro file's header created by the user. Similar to the `angle` field, this file specifies a series of floats to *add* to the initial yaw per tick
 
