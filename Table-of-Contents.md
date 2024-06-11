@@ -7,18 +7,18 @@
 * Using different movement types
 * JSON format
 
-[[Camera Input|camera macro]]  
+[[Camera Input|camera input]]  
 * Creating a camera macro
 * Numerical angle
 * Angle from file
 * JSON format
 
-[[How to Stop a Macro|stop macro]]  
+[[How to Stop a Macro|stopping macros]]  
 * Creating a stop macro
 * How to link stop macros with input macros
 * JSON format
 
-[[Event Macro|event macro]]  
+[[Event Macro|events]]  
 * Creating an event macro
 * Using different event types
 * ID precedence of macros
