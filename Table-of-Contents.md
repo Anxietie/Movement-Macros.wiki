@@ -24,4 +24,6 @@
 * Using different event types
 * JSON format
 
-
+[[Debug Mode|debug mode]]
+* How to toggle debug mode
+* Displayed information
